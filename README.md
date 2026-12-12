@@ -1,10 +1,5 @@
 # E-commerce Global Business Analysis
 
-> **Project status:** Analysis framework and reporting template. Replace
-> every `TODO`, `[INSERT ...]`, and placeholder result with validated
-> outputs after running the notebooks and SQL scripts. Do not report
-> figures until they have been calculated from the source data.
-
 ## 1. Project overview
 
 This project analyzes four related e-commerce datasets---customers,
@@ -80,11 +75,6 @@ composite key `touchpoint_date`,
 
 - Confirm whether each proposed key is unique and document the actual
   grain.
-- `refund_date` is reported as `float64`. Inspect sample values and
-  determine whether they are Excel serial dates, timestamps, or
-  another representation before conversion.
-- `discount_used` indicates discount usage, not discount amount or
-  discount percentage.
 - The campaign table does not report spend or impressions.
   Conventional click-through rate, customer acquisition cost, return
   on ad spend, and marketing ROI cannot be calculated from the
@@ -107,8 +97,9 @@ composite key `touchpoint_date`,
 ecommerce-global-business-analysis/
 ├── README.md
 ├── data/
-│   ├── raw/                         # Original files; do not overwrite
+│   ├── raw/                         # Original files
 │   └── processed/                   # Cleaned files and analysis-ready tables
+├── charts
 ├── notebooks/
 │   ├── 01_data_quality.ipynb
 │   ├── 02_sales_and_refunds.ipynb
@@ -139,11 +130,6 @@ ecommerce-global-business-analysis/
 ├── requirements.txt
 └── .gitignore
 ```
-
-Keep raw source files unchanged. Store credentials, private customer
-data, and large raw datasets outside public repositories. If the source
-files are sensitive, commit only synthetic examples or instructions for
-obtaining the data.
 
 ## 4. Analytical workflow
 
